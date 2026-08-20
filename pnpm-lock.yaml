@@ -81,6 +81,9 @@ importers:
       '@repo/shared':
         specifier: workspace:*
         version: link:../../packages/shared
+      '@repo/widget':
+        specifier: workspace:*
+        version: link:../../packages/widget
       ai:
         specifier: ^7.0.66
         version: 7.0.66(zod@4.4.3)
@@ -144,6 +147,19 @@ importers:
         specifier: ^4.0.5
         version: 4.4.3
     devDependencies:
+      typescript:
+        specifier: ^5.7.3
+        version: 5.9.3
+
+  packages/widget:
+    dependencies:
+      '@repo/shared':
+        specifier: workspace:*
+        version: link:../shared
+    devDependencies:
+      tsup:
+        specifier: ^8.5.0
+        version: 8.5.1(jiti@2.7.0)(postcss@8.5.26)(tsx@4.23.12)(typescript@5.9.3)
       typescript:
         specifier: ^5.7.3
         version: 5.9.3

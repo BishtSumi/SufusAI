@@ -19,3 +19,4 @@ pnpm-debug.log*
 
 # built API bundle (uploaded to Vercel via .vercelignore, not committed)
 apps/api/index.js
+apps/web/public/widget.js

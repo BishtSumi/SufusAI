@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Voltway — Sufus widget demo</title>
+  <meta name="robots" content="noindex" />
+  <style>
+    :root { --ink:#101828; --muted:#667085; --line:#e4e7ec; --accent:#4f46e5; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font: 16px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: var(--ink); background: #fff; -webkit-font-smoothing: antialiased;
+    }
+    .bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
+      padding: 18px 32px; border-bottom: 1px solid var(--line);
+      position: sticky; top: 0; background: #fff; z-index: 10;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 650; font-size: 18px; }
+    .brand span.dot {
+      width: 26px; height: 26px; border-radius: 8px;
+      background: linear-gradient(135deg, #6366f1, var(--accent));
+    }
+    nav { display: flex; gap: 24px; font-size: 14px; color: var(--muted); }
+    .hero { max-width: 1080px; margin: 0 auto; padding: 72px 32px 40px; }
+    .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+    h1 { margin-top: 12px; font-size: clamp(32px, 5vw, 52px); line-height: 1.1; letter-spacing: -.025em; max-width: 16ch; }
+    .lede { margin-top: 18px; font-size: 18px; color: var(--muted); max-width: 56ch; }
+    .grid { max-width: 1080px; margin: 0 auto; padding: 24px 32px 96px;
+      display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .card { border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+    .card h3 { font-size: 15px; }
+    .card p { margin-top: 8px; font-size: 14px; color: var(--muted); }
+    .price { margin-top: 14px; font-weight: 650; }
+    .note {
+      max-width: 1080px; margin: 0 auto 96px; padding: 18px 32px;
+      font-size: 13px; color: var(--muted);
+    }
+    .note code { background: #f2f4f7; padding: 2px 6px; border-radius: 5px; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <div class="brand"><span class="dot"></span> Voltway</div>
+    <nav><a>Laptops</a><a>Audio</a><a>Accessories</a><a>Support</a></nav>
+  </div>
+
+  <section class="hero">
+    <div class="eyebrow">Demo storefront</div>
+    <h1>A fictional shop with a real support agent.</h1>
+    <p class="lede">
+      Voltway does not exist. This page exists to show what Sufus looks like sitting on
+      somebody else's site — their branding, their layout, our agent in the corner.
+      Open the launcher and ask about an order.
+    </p>
+  </section>
+
+  <section class="grid">
+    <div class="card"><h3>Aurora HP900 Headphones</h3><p>Over-ear, active noise cancelling.</p><div class="price">$249.00</div></div>
+    <div class="card"><h3>Meridian MX11 Keyboard</h3><p>Low-profile mechanical, hot-swappable.</p><div class="price">$139.00</div></div>
+    <div class="card"><h3>Lumen 4K Webcam</h3><p>Auto-framing with a physical shutter.</p><div class="price">$98.00</div></div>
+  </section>
+
+  <p class="note">
+    The widget below is loaded with one line:
+    <code>&lt;script src="/widget.js" data-brand="#4f46e5" data-brand-hi="#6366f1"&gt;&lt;/script&gt;</code>
+    — the accent is Voltway's indigo, passed to the frame at runtime, not a rebuild.
+  </p>
+
+  <script src="/widget.js" data-brand="#4f46e5" data-brand-hi="#6366f1" data-label="Ask Voltway"></script>
+</body>
+</html>
