@@ -4,7 +4,6 @@ import {
   toUIMessageStream,
   type ModelMessage,
 } from "ai";
-import type { AgentType } from "@repo/shared";
 import { routeMessage } from "../agents/router.agent.js";
 import { createSubAgent } from "../agents/subagents.js";
 import { getAgentDefinition } from "../agents/registry.js";
