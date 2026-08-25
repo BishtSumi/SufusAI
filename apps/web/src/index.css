@@ -72,6 +72,36 @@ body {
   transform: translateY(-2px);
 }
 
+/* The demo link is the one thing in the sidebar we want clicked, so it gets
+   motion nothing else has. Slow enough to read as inviting, not as an alert. */
+@keyframes breathe {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 1px rgba(249, 115, 22, 0.35),
+      0 8px 26px -10px rgba(249, 115, 22, 0.5);
+  }
+  50% {
+    box-shadow:
+      0 0 0 1px rgba(249, 115, 22, 0.6),
+      0 14px 36px -8px rgba(249, 115, 22, 0.9);
+  }
+}
+
+.breathe {
+  animation: breathe 2.8s ease-in-out infinite;
+}
+
+/* A looping glow is exactly what vestibular-sensitive users ask to turn off. */
+@media (prefers-reduced-motion: reduce) {
+  .breathe {
+    animation: none;
+    box-shadow:
+      0 0 0 1px rgba(249, 115, 22, 0.45),
+      0 10px 30px -10px rgba(249, 115, 22, 0.7);
+  }
+}
+
 /* Three dots that actually convey "still working" without a layout shift. */
 @keyframes pulse-dot {
   0%,
